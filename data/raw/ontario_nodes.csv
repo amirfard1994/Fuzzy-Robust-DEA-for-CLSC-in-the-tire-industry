@@ -1,0 +1,32 @@
+name,lat,lon,population_2021,province,note
+Toronto,43.6532,-79.3832,6202225,ON,CMA
+Ottawa,45.4215,-75.6972,1017449,ON,City of Ottawa (Ontario part of Ottawa-Gatineau CMA approximated by the city)
+Hamilton,43.2557,-79.8711,785184,ON,CMA
+Kitchener-Waterloo,43.4516,-80.4925,575847,ON,CMA Kitchener-Cambridge-Waterloo
+London,42.9849,-81.2453,543551,ON,CMA
+St. Catharines-Niagara,43.1594,-79.2469,433604,ON,CMA
+Windsor,42.3149,-83.0364,422630,ON,CMA
+Oshawa,43.8971,-78.8658,415311,ON,CMA
+Barrie,44.3894,-79.6903,212856,ON,CMA
+Kingston,44.2312,-76.4860,172546,ON,CMA
+Greater Sudbury,46.4917,-80.9930,170605,ON,CMA
+Guelph,43.5448,-80.2482,165588,ON,CMA
+Brantford,43.1394,-80.2644,144162,ON,CMA
+Peterborough,44.3091,-78.3197,128624,ON,CMA
+Thunder Bay,48.3809,-89.2477,123258,ON,CMA
+Belleville-Quinte West,44.1628,-77.3832,111184,ON,CMA
+Chatham-Kent,42.4048,-82.1910,104316,ON,CA
+Sarnia,42.9745,-82.4066,97592,ON,CA
+Kawartha Lakes,44.3500,-78.7333,79247,ON,CA
+Sault Ste. Marie,46.5219,-84.3461,76731,ON,CA
+North Bay,46.3091,-79.4608,71736,ON,CA
+Norfolk,42.8370,-80.3040,67490,ON,CA
+Cornwall,45.0213,-74.7303,61415,ON,CA
+Woodstock,43.1306,-80.7467,46705,ON,CA
+Timmins,48.4758,-81.3305,41145,ON,CA
+Napanee,44.2487,-76.9500,,ON,existing tire plant (about 19000 tires/day; 575M CAD expansion announced Aug 2024 adding about 2 million tires/yr)
+Joliette,46.0217,-73.4400,,QC,existing tire plant (up to 18300 tires/day)
+Buffalo-Niagara gateway,42.8864,-78.8784,,NY,gateway node aggregating supply from U.S. plants
+Detroit-Windsor gateway,42.3314,-83.0458,,MI,gateway node for raw materials
+Montreal,45.5019,-73.5674,,QC,raw-material hub
+Mississauga,43.5890,-79.6441,,ON,distribution hub (Greater Toronto Area)
