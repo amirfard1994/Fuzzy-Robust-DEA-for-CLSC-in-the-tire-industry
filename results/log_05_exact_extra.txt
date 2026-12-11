@@ -1,0 +1,2 @@
+{'instance': 'B9_s1', 'n_var': 54071, 'n_row': 6963, 'n_bin': 359, 'status': 'Time limit reached', 'obj': 6551.460609747546, 'bound': 6514.261560517771, 'gap': 0.006020018379181808, 'time': 601.8505465984344}
+{'instance': 'B10_s1', 'n_var': 72198, 'n_row': 8556, 'n_bin': 432, 'status': 'Time limit reached', 'obj': 8116.635807419029, 'bound': 8094.927822508722, 'gap': 0.002836551754306795, 'time': 607.029746055603}

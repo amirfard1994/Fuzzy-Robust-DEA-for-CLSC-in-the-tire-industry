@@ -1,0 +1,24 @@
+ROB duplicates STO -> excluded from DEA
+ROB-MAD duplicates ROB-L1 -> excluded from DEA
+OM2 duplicates ROB-L1 -> excluded from DEA
+NCLOSE duplicates STO -> excluded from DEA
+NOFLEX duplicates SQ -> excluded from DEA
+      code  CCR_nominal_noAR  CCR_nominal  CCR_expected  L0.0_index  L0.5_index  L1.0_index  L0.5_rank
+0       SQ            1.0000       0.4204        0.4285      0.4274      0.4274      0.4274         13
+1      DET            1.0000       1.0000        0.8978      0.7472      0.7397      0.7322         12
+2    DET-H            0.9587       0.9587        1.0000      0.8456      0.8312      0.8169          4
+3      STO            0.9301       0.9301        0.9913      0.8506      0.8350      0.8194          3
+4   ROB-L1            0.9208       0.9208        0.9815      0.8465      0.8309      0.8152          5
+5   ROB-L2            0.9207       0.9207        0.9814      0.8465      0.8308      0.8152          6
+6    ETA50            0.9389       0.9389        1.0000      0.8503      0.8350      0.8197          2
+7    ETA95            0.9153       0.9153        0.9757      0.8430      0.8270      0.8110          8
+8     OM05            0.9389       0.9389        0.9827      0.8528      0.8374      0.8219          1
+9      LOC            0.8956       0.8956        0.9476      0.8331      0.8180      0.8028         10
+10     EXP            0.9170       0.9170        0.9774      0.8448      0.8292      0.8136          7
+11     REC            0.8983       0.8983        0.9504      0.8342      0.8190      0.8038          9
+12   NOPEN            0.9849       0.9641        0.9516      0.8003      0.7890      0.7778         11
+        compare  spearman  kendall  n_efficient
+0   CCR_nominal     0.302    0.385          1.0
+1  CCR_expected     0.934    0.821          2.0
+2    L0.0_index     0.978    0.923          NaN
+3    L1.0_index     1.000    1.000          NaN
