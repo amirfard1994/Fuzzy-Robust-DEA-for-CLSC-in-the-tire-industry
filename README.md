@@ -1,11 +1,5 @@
 # DFR-CLSC: Data-driven fuzzy robust CLSC network redesign with capacity reconfiguration
 
-Code, data and instances for the paper
-
-> Fathollahi-Fard, A. M., & Dia, M. *Data-driven fuzzy robust closed-loop supply chain network redesign
-> considering capacity reconfiguration strategies: an ALNS and fuzzy robust DEA framework for the North
-> American tire industry.* (submitted to *Expert Systems with Applications*).
-
 The framework has five stages:
 
 | Stage | What it does | Code |
